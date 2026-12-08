@@ -20,3 +20,6 @@ coverage
 # logs and misc
 *.log
 .DS_Store
+
+# typescript build cache
+*.tsbuildinfo

@@ -1,5 +1,5 @@
 {
-  "extends": "@tracker/tsconfig/base.json",
+  "extends": "../../tsconfig.json",
   "compilerOptions": {
     "module": "NodeNext",
     "moduleResolution": "NodeNext",

@@ -13,7 +13,6 @@
     "typecheck": "turbo run typecheck"
   },
   "devDependencies": {
-    "@tracker/tsconfig": "workspace:*",
     "turbo": "^2.11.14"
   }
 }
