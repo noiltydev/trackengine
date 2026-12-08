@@ -23,3 +23,4 @@ coverage
 
 # typescript build cache
 *.tsbuildinfo
+next-env.d.ts
