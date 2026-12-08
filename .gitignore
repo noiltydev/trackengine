@@ -1,0 +1,22 @@
+# dependencies
+node_modules
+
+# builds
+dist
+build
+.next
+out
+
+# turborepo
+.turbo
+
+# tests
+coverage
+
+# env
+.env
+.env.*
+
+# logs and misc
+*.log
+.DS_Store
